@@ -17,7 +17,7 @@ birth_year=int(birth_year)
 age=2026-birth_year
 
 
-print(f"Hi,{name}! You are approximately {age} years old.")
+print(f"Hi, {name}! You are approximately {age} years old.")
 
 #Section 3 Assisgnment 
 num_1= input("Enter the first number: ")
@@ -26,9 +26,9 @@ num_2= input("Enter the second number: ")
 num_1= float(num_1)
 num_2= float(num_2)
 
-result= num_1 * num_2
+result= num_1 × num_2
 
-print(f"{num_1} * {num_2} = {result}")
+print(f"{num_1} × {num_2} = {result}")
 
 #Section 4 Assignment 
 item = "Cup of coffee"
